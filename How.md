@@ -4,7 +4,7 @@
 
 首先我们要引入tcb-js-sdk
 
-#### 方法一：通过CND引入
+#### 方法一：通过CDN引入
 
 ```javascript
 <script src="//imgcache.qq.com/qcloud/tcbjs/${version}/tcb.js"></script>
